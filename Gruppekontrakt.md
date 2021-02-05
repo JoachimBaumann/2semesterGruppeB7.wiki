@@ -19,40 +19,40 @@
 * Alle bidrager til gruppen med deres kompetencer løbende med projektet. 
 * En struktureret arbejdsproces som bidrager til at effektivt arbejdsmiljø. 
 
-## 3.Arbejdstider
+## 3. Arbejdstider
 * Faste mødetider: 
 * Tirsdag 8-16
 * Fredag 8-12
 * Yderligere møder aftales efter behov
 
-Gruppemøder 
-Møder foregår online på Discord eller fysisk, hvis fysisk undervisning bliver muligt.
-Aftaler om mødetider, hjemmearbejde, mm. samt sygemelding til møder skrives på Messenger - her ser alle det hurtigst
-Dokumenter samles på Google Docs - her er det tilgængeligt for alle 
-Overblik over opgaver holdes styr på i kanbanboard
+## 4. Gruppemøder 
+* Møder foregår online på Discord eller fysisk, hvis fysisk undervisning bliver muligt.
+* Aftaler om mødetider, hjemmearbejde, mm. samt sygemelding til møder skrives på Messenger - her ser alle det hurtigst
+* Dokumenter samles på Google Docs - her er det tilgængeligt for alle 
+* Overblik over opgaver holdes styr på i kanbanboard
 
-Organisering og struktur af møder
+## 5. Organisering og struktur af møder
 Under projektet vil der skiftevis fra møde til møde blive roteret i ordstyrer, referent, og logbog-skriver, så alle kommer til at prøve de enkelte funktioner.
-Referent 
+## 5.1 Referent 
 Referenten skriver idéer og beslutninger ned som kommer frem i løbet af mødet.
-Logbog-skriver 
+## 5.2 Logbog-skriver 
 Sørger for en overordnet logbog om hvad der er sket i løbet af dagen, og om vi nåede hvad vi ville.
-Ordstyrer 
+## 5.3 Ordstyrer 
 Styrer dagen ud fra planen som lægges om morgen når mødet startes. Ordstyrerens job er at sørge for at vi når igennem dagens mål. 
-Dagsorden for møder 
-Vejledermøde 
-Hvad har vi opnået siden sidst?
-Fremlægge spørgsmål og problemstillinger vi er stødt ind i 
-Dagens gang
-Diskutere hvad der blev sagt på vejledermødet
-Lægge en plan for dagen og uddelegere opgaver - vi anvender kanban board
-Udføre opgaver - husk at kommunikere undervejs: diskutér problemer man støder ind i osv. 
-Evaluere dagens gang - nåede vi det vi ville, hvad var svært?
-Skal der laves noget hjemme til næste gang? 
-Skal vi mødes yderligere ud over det næste aftalte møde? (tirsdag og fredag) 
-Skrive logbog 
-Efter mødet
-Mail sendes til vejleder med eventuelle spørgsmål og indkaldelse til næste møde senest fredag
+## 5.4 Dagsorden for møder 
+### 1. Vejledermøde 
+### * a. Hvad har vi opnået siden sidst?
+### * b. Fremlægge spørgsmål og problemstillinger vi er stødt ind i 
+### 2. Dagens gang
+### * a. Diskutere hvad der blev sagt på vejledermødet
+### * b. Lægge en plan for dagen og uddelegere opgaver - vi anvender kanban board
+### * c. Udføre opgaver - husk at kommunikere undervejs: diskutér problemer man støder ind i osv. 
+### * d. Evaluere dagens gang - nåede vi det vi ville, hvad var svært?
+### * e. Skal der laves noget hjemme til næste gang? 
+### * f. Skal vi mødes yderligere ud over det næste aftalte møde? (tirsdag og fredag) 
+### * g. Skrive logbog 
+### 3. Efter mødet
+### * Mail sendes til vejleder med eventuelle spørgsmål og indkaldelse til næste møde senest fredag
 
 Logbog template 
 Dato for dagens møde
