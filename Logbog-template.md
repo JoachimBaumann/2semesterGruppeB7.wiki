@@ -7,3 +7,4 @@
 - Ændringer skrives også her, og forklaring på hvorfor gruppen har valgt at lave ændringen 
 
 ## Til næste gang:
+- dagsorden osv.
