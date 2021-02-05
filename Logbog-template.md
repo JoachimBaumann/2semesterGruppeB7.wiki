@@ -1,5 +1,4 @@
-# Dato
-- Dato for dagens møde 
+# Dato xx-xx-xxxx
 ## Dagens fokuspunkt 
 - Hvad har gruppen fokuseret på i dag? 
 ## Individuel logbog 
