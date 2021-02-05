@@ -1,29 +1,29 @@
-1.  Forventninger til og mål med projektet 
-1.1. Forventninger 
+# 1.  Forventninger til og mål med projektet 
+## 1.1. Forventninger 
 * Gruppen har en fælles forventning om at alle folk bidrager med en aktiv indsats.  
 * Samt at der bliver mødt til de angivne tidspunkter.  
 * Hjælper hinanden med at øge hinandens faglighed.   
 * Gruppen har konstant et overblik over det der skal opnås. 
 * Vi forventer desuden at der er en god kommunikation blandt gruppemedlemmerne og at alle er med.
 
-1.2. Mål
-Mål med projektet, er et fuldendt og præsentabelt produkt. 
-At øge ens faglige og personlige kompetencer i forhold til gruppearbejde, problemstillingsdannelse og programmering. 
-At alle gruppens medlemmer består eksamen. 
+## 1.2. Mål
+* Mål med projektet, er et fuldendt og præsentabelt produkt. 
+* At øge ens faglige og personlige kompetencer i forhold til gruppearbejde, problemstillingsdannelse og programmering. 
+* At alle gruppens medlemmer består eksamen. 
 
-Hvad motiverer den enkelte i gruppen til at gøre en indsats? 
-Fælles ansvar for en god præstation.  
-Personligt ansvar for, ikke at trække sin gruppe ned.   
-Opgaverne er af overskuelige kaliber. 
-Der er et godt overblik og organisering af gruppen for at undgå unødvendigt arbejde.  
-Alle bidrager til gruppen med deres kompetencer løbende med projektet. 
-En struktureret arbejdsproces som bidrager til at effektivt arbejdsmiljø. 
+## 2. Hvad motiverer den enkelte i gruppen til at gøre en indsats? 
+* Fælles ansvar for en god præstation.  
+* Personligt ansvar for, ikke at trække sin gruppe ned.   
+* Opgaverne er af overskuelige kaliber. 
+* Der er et godt overblik og organisering af gruppen for at undgå unødvendigt arbejde.  
+* Alle bidrager til gruppen med deres kompetencer løbende med projektet. 
+* En struktureret arbejdsproces som bidrager til at effektivt arbejdsmiljø. 
 
-Arbejdstider
-Faste mødetider: 
-Tirsdag 8-16
-Fredag 8-12
-Yderligere møder aftales efter behov
+## 3.Arbejdstider
+* Faste mødetider: 
+* Tirsdag 8-16
+* Fredag 8-12
+* Yderligere møder aftales efter behov
 
 Gruppemøder 
 Møder foregår online på Discord eller fysisk, hvis fysisk undervisning bliver muligt.
