@@ -1,12 +1,12 @@
-Forventninger til og mål med projektet 
-Forventninger 
-Gruppen har en fælles forventning om at alle folk bidrager med en aktiv indsats.  
-Samt at der bliver mødt til de angivne tidspunkter.  
-Hjælper hinanden med at øge hinandens faglighed.   
-Gruppen har konstant et overblik over det der skal opnås. 
-Vi forventer desuden at der er en god kommunikation blandt gruppemedlemmerne og at alle er med.
+1.  Forventninger til og mål med projektet 
+1.1. Forventninger 
+* Gruppen har en fælles forventning om at alle folk bidrager med en aktiv indsats.  
+* Samt at der bliver mødt til de angivne tidspunkter.  
+* Hjælper hinanden med at øge hinandens faglighed.   
+* Gruppen har konstant et overblik over det der skal opnås. 
+* Vi forventer desuden at der er en god kommunikation blandt gruppemedlemmerne og at alle er med.
 
-Mål
+1.2. Mål
 Mål med projektet, er et fuldendt og præsentabelt produkt. 
 At øge ens faglige og personlige kompetencer i forhold til gruppearbejde, problemstillingsdannelse og programmering. 
 At alle gruppens medlemmer består eksamen. 
