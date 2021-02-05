@@ -41,45 +41,47 @@ Sørger for en overordnet logbog om hvad der er sket i løbet af dagen, og om vi
 Styrer dagen ud fra planen som lægges om morgen når mødet startes. Ordstyrerens job er at sørge for at vi når igennem dagens mål. 
 ## 5.4 Dagsorden for møder 
 ### 1. Vejledermøde 
-### * a. Hvad har vi opnået siden sidst?
-### * b. Fremlægge spørgsmål og problemstillinger vi er stødt ind i 
+* Hvad har vi opnået siden sidst?
+* Fremlægge spørgsmål og problemstillinger vi er stødt ind i 
 ### 2. Dagens gang
-### * a. Diskutere hvad der blev sagt på vejledermødet
-### * b. Lægge en plan for dagen og uddelegere opgaver - vi anvender kanban board
-### * c. Udføre opgaver - husk at kommunikere undervejs: diskutér problemer man støder ind i osv. 
-### * d. Evaluere dagens gang - nåede vi det vi ville, hvad var svært?
-### * e. Skal der laves noget hjemme til næste gang? 
-### * f. Skal vi mødes yderligere ud over det næste aftalte møde? (tirsdag og fredag) 
-### * g. Skrive logbog 
+* Diskutere hvad der blev sagt på vejledermødet
+* Lægge en plan for dagen og uddelegere opgaver - vi anvender kanban board
+* Udføre opgaver - husk at kommunikere undervejs: diskutér problemer man støder ind i osv. 
+* Evaluere dagens gang - nåede vi det vi ville, hvad var svært?
+* Skal der laves noget hjemme til næste gang? 
+* Skal vi mødes yderligere ud over det næste aftalte møde? (tirsdag og fredag) 
+* Skrive logbog 
 ### 3. Efter mødet
-### * Mail sendes til vejleder med eventuelle spørgsmål og indkaldelse til næste møde senest fredag
+* Mail sendes til vejleder med eventuelle spørgsmål og indkaldelse til næste møde senest fredag
 
-Logbog template 
-Dato for dagens møde
-Dagens fokuspunkt: 
-Hvad har gruppen fokuseret på i dag? 
-Individuel logbog: 
-Hvad har den enkelte arbejdet med, hvad har personen nået? 
-Bemærkninger:
-Forklaringer på hvorfor ting er gjort som de er, og hvorfor vi har valgt at arbejde med dem på en bestemt måde 
-Ændringer skrives også her, og forklaring på hvorfor gruppen har valgt at lave ændringen 
+## 6. Logbog template 
+### 1. Dato for dagens møde
+### 2. Dagens fokuspunkt: 
+* Hvad har gruppen fokuseret på i dag? 
+### 3. Individuel logbog: 
+* Hvad har den enkelte arbejdet med, hvad har personen nået? 
+### 4 Bemærkninger:
+* Forklaringer på hvorfor ting er gjort som de er, og hvorfor vi har valgt at arbejde med dem på en bestemt måde 
+* Ændringer skrives også her, og forklaring på hvorfor gruppen har valgt at lave ændringen 
 
-Ordensregler
-Diskussioner og uoverensstemmelser skal foregå på møder i Discord og ikke over Messenger, medmindre det er en lille bagatel 
-Fravær skal meldes i Messenger-gruppen så tidligt som muligt
-Man opfører sig ordentligt overfor hinanden og siger fra hvis nogen overskrider grænser - ellers hjælper andre gruppemedlemmer til dette
-Hvis man har det svært og har behov for plads, skal det respekteres af andre gruppemedlemmer - men det er okay at spørge ind: hvorfor svarer du aldrig på messenger, hvorfor mødte du ikke op selvom vi havde aftalt det 
-I tilfælde af “reglerne” ikke bliver overholdt, og vi ikke kan løse det selv, (f.eks. et gruppemedlem er inaktiv)  inddrager vi vores projektvejleder.
-Der findes ingen dumme spørgsmål!!
-Der skal skrives kommentarer i koden så alle ved hvad der foregår!
+## 7. Ordensregler
+* Diskussioner og uoverensstemmelser skal foregå på møder i Discord og ikke over Messenger, medmindre det er en lille bagatel 
+* Fravær skal meldes i Messenger-gruppen så tidligt som muligt
+* Man opfører sig ordentligt overfor hinanden og siger fra hvis nogen overskrider grænser - ellers hjælper andre gruppemedlemmer til dette
+* Hvis man har det svært og har behov for plads, skal det respekteres af andre gruppemedlemmer - men det er okay at spørge ind: hvorfor svarer du aldrig på messenger, hvorfor mødte du ikke op selvom vi havde aftalt det 
+* I tilfælde af “reglerne” ikke bliver overholdt, og vi ikke kan løse det selv, (f.eks. et gruppemedlem er inaktiv)  inddrager vi vores projektvejleder.
+* Der findes ingen dumme spørgsmål!!
+* Der skal skrives kommentarer i koden så alle ved hvad der foregår!
 
-Konflikthåndtering
-Hvis 2 fra gruppen bliver uvenner skal resten af gruppen hjælpe dem med at løse konflikten. Hvis det ikke kan lade sig gøre inddrager vi projektvejleder.
-Vi skal undgå at danne kliker og holde andre udenfor.
-Alle skal være enige om de beslutninger der bliver truffet og alle skal blive hørt, så der ikke opstår misforståelser blandt os (som kan lede til konflikter).
+## 8. Konflikthåndtering
+* Hvis 2 fra gruppen bliver uvenner skal resten af gruppen hjælpe dem med at løse konflikten. Hvis det ikke kan lade sig gøre inddrager vi projektvejleder.
+* Vi skal undgå at danne kliker og holde andre udenfor.
+* Alle skal være enige om de beslutninger der bliver truffet og alle skal blive hørt, så der ikke opstår misforståelser blandt os (som kan lede til konflikter).
 
-Kontaktoplysninger
+## 9. Kontaktoplysninger
+
 Gruppeoplysninger:
+
 Oskar Præstholm 
 Mail: ospra20@student.sdu.dk   
 Telefon: 60 13 77 75 
