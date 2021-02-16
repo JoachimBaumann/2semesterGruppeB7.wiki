@@ -1,7 +1,7 @@
 # Dato 16-02-2021
 ## Dagens fokuspunkt 
 - Vi startede dagen ud med et vejledermøde med Henrik, hvor vi fik besvaret nogle spørgsmål angående afgrænsninger, faglige vidensgrundlag og her fik vi også kigget på vores problemformulering som vi blev enige om skulle laves om. Efter vejleder mødet kiggede vi på vores problemformulering og diskuterede lidt frem og tilbage og skrev nogle forslag på en ny problemformulering. Vi fandt ikke frem til en ny problemformulering da vi gerne vil høre vejleder hvad han synes omkring vores forslag først.
-Derefter lavede vi en Belbin gruppeprofil i fællesskab og da vi blev færdige med det gik vi igang med metode i elaborationsfasen (punkt 6) hvor vi fik skrevet noget generel teori omkring UP og Scrum og hvordan vi vil kombinerer disse i vores projekt. 
+Derefter lavede vi en Belbin gruppeprofil i fællesskab og da vi blev færdige med det gik vi igang med metode i elaborationsfasen (punkt 6) hvor vi fik skrevet hvordan vi vil kombinerer UP og Scrum i vores projekt, derudover fik vi skrevet nogle metoder ned som vi vil benytte. Vi fik derudover også skrevet noget generel teori omkring UP og Scrum i det fagligevidensgrundlag. 
 
 ## Bemærkninger 
 - Vi har alle været til stede og arbejdet sammen om de forskellige ting. Der har været en god dynamik og en god kommunikation.
