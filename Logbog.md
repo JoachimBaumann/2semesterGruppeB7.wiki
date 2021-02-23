@@ -1,3 +1,14 @@
+# Dato 23-02-2021
+## Dagens fokuspunkt 
+- Vi startede dagen ud med at finde frem til en problemformulering med hjælp fra vejleder, da vejleder mente at de forslag vi havde ikke ramte helt plet. Efter at være kommet frem til en problemformulering, snakkede vi lidt om underspørgsmål, skrev nogle ned og gik igang med problemanalysen. Til problemanalysen fik vi skrevet en del og fik et bedre indblik i casen. Efter at have skrevet problemanalysen, som stadig mangler en smule, gik vi igang med brugsmønstre. Her lavede vi en aktørliste, brugsmønsterliste og et brugsmønsterdiagram. Til slut kiggede vi på metoder, hvor vi snakkede frem og tilbage om hvilke metoder der ville være relevante at have med - her fik vi skrevet om moscow, par-programmering, code review, KanBan board og fik lavet et Grantt diagram. 
+Vi sluttede dagen af med at skrive spørgsmål til Henrik.
+
+## Bemærkninger 
+- I dag er vi gået mere i dybden med casen, hvilket har givet os et bedre overblik. Vi har snakket godt sammen og der har ikke været nogle gnidninger. Alt i alt har vi nået det vi ville og mere til. 
+
+## Til næste gang:
+- Til næste gang skal vi arbejde videre med brugsmønstre, metoder og teori i det fagligevidensgrundlag.
+
 # Dato 16-02-2021
 ## Dagens fokuspunkt 
 - Vi startede dagen ud med et vejledermøde med Henrik, hvor vi fik besvaret nogle spørgsmål angående afgrænsninger, faglige vidensgrundlag og her fik vi også kigget på vores problemformulering som vi blev enige om skulle laves om. Efter vejleder mødet kiggede vi på vores problemformulering og diskuterede lidt frem og tilbage og skrev nogle forslag på en ny problemformulering. Vi fandt ikke frem til en ny problemformulering da vi gerne vil høre vejleder hvad han synes omkring vores forslag først.
