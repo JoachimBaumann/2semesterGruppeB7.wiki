@@ -1,3 +1,10 @@
+# Dato 26-02-2021
+## Dagens fokuspunkt 
+- Idag har vi uddybet vidensgrundlag, samt forberedt spørgsmål til tirsdagens virksomhedsmøde.
+
+## Til næste gang:
+- Detaljeret brugsmønster
+
 # Dato 23-02-2021
 ## Dagens fokuspunkt 
 - Vi startede dagen ud med at finde frem til en problemformulering med hjælp fra vejleder, da vejleder mente at de forslag vi havde ikke ramte helt plet. Efter at være kommet frem til en problemformulering, snakkede vi lidt om underspørgsmål, skrev nogle ned og gik igang med problemanalysen. Til problemanalysen fik vi skrevet en del og fik et bedre indblik i casen. Efter at have skrevet problemanalysen, som stadig mangler en smule, gik vi igang med brugsmønstre. Her lavede vi en aktørliste, brugsmønsterliste og et brugsmønsterdiagram. Til slut kiggede vi på metoder, hvor vi snakkede frem og tilbage om hvilke metoder der ville være relevante at have med - her fik vi skrevet om moscow, par-programmering, code review, KanBan board og fik lavet et Grantt diagram. 
