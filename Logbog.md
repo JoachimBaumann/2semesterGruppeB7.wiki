@@ -1,3 +1,13 @@
+# Dato xx-xx-xxxx
+## Dagens fokuspunkt 
+- I dag har vi haft vores første interview med kunden TV2 hvor vi fik besvaret vores spørgsmål. Efter interviewet fik vi lavet detaljeret brugsmønstre, og opdateret vores brugsmønsterdiagram så det også blev detaljeret. Til slut arbejdede vi på supplerende krav, hvor de fleste af disse krav blev nævnt til interviewet. 
+
+## Bemærkninger 
+- Vi sluttede tidligere i dag end normalt, da et gruppemedlem skulle til tandlægen og et andet gruppemedlem havde migræne. Derfor tænkte vi ikke det gav mening at vi fortsætte når to medlemmer manglede.
+
+## Til næste gang:
+- Kigge efter mangler.
+
 # Dato 26-02-2021
 ## Dagens fokuspunkt 
 - Idag har vi uddybet vidensgrundlag, samt forberedt spørgsmål til tirsdagens virksomhedsmøde.
