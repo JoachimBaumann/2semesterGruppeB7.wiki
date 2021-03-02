@@ -1,4 +1,4 @@
-# Dato xx-xx-xxxx
+# Dato 02-03-2021
 ## Dagens fokuspunkt 
 - I dag har vi haft vores første interview med kunden TV2 hvor vi fik besvaret vores spørgsmål. Efter interviewet fik vi lavet detaljeret brugsmønstre, og opdateret vores brugsmønsterdiagram så det også blev detaljeret. Til slut arbejdede vi på supplerende krav, hvor de fleste af disse krav blev nævnt til interviewet. 
 
