@@ -1,3 +1,13 @@
+# Dato 05-03-2021
+## Dagens fokuspunkt 
+- Vi har i dag rettet vores detaljerede use cases og er gået i gang med prioteringer, hvor der opstod en masse spørgsmål.
+
+## Bemærkninger 
+- Alle har været til stede.
+
+## Til næste gang:
+- Finde ud af hvilke spørgsmål vi har til vejleder - hvad vi mangler at få styr på.
+
 # Dato 02-03-2021
 ## Dagens fokuspunkt 
 - I dag har vi haft vores første interview med kunden TV2 hvor vi fik besvaret vores spørgsmål. Efter interviewet fik vi lavet detaljeret brugsmønstre, og opdateret vores brugsmønsterdiagram så det også blev detaljeret. Til slut arbejdede vi på supplerende krav, hvor de fleste af disse krav blev nævnt til interviewet. 
