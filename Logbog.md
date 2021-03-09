@@ -1,3 +1,13 @@
+# Dato 09-03-2021
+## Dagens fokuspunkt 
+- Gruppen har fokuseret på at blive færdig med Inceptions dokumentet, da Lone ændrede deadline forhold til den planlagte afleveringsdato.
+
+## Bemærkninger 
+
+## Til næste gang:
+- Alle i gruppen læser vores inceptionsdokument igennem inden møde, og notere hvis der er noget der skal ændres / forslag til.
+
+
 # Dato 05-03-2021
 ## Dagens fokuspunkt 
 - Vi har i dag rettet vores detaljerede use cases og er gået i gang med prioteringer, hvor der opstod en masse spørgsmål.
