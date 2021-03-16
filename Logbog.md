@@ -1,3 +1,13 @@
+# Dato 16-03-2021
+## Dagens fokuspunkt 
+Vi har idag fået review på vores inceptionsdokument, og har fokuseret på at få rettet til, forhold til feedback.
+
+
+## Til næste gang:
+til næste gang vil vi få færdiggjort inceptions dokumentet så vi kan aflevere fredag.
+
+
+
 # Dato 09-03-2021
 ## Dagens fokuspunkt 
 - Gruppen har fokuseret på at blive færdig med Inceptions dokumentet, da Lone ændrede deadline forhold til den planlagte afleveringsdato.
