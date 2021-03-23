@@ -1,3 +1,14 @@
+# Dato 23-03-2021
+## Dagens fokuspunkt 
+- Vi har fået kigget på SCRUM og snakket om roller, derudover er vi kommet godt igang med brugsmønsterrealisering hvor vi har udarbejdet et detaljeret brugsmønster for alle use cases og desuden er vi gået igang med klassediagrammet. 
+
+## Bemærkninger 
+- Alle har været til stede og arbejdet hårdt.
+
+## Til næste gang:
+- Brugsmønsterrealisering og klassediagram skal gøres færdig.
+
+
 # Dato 16-03-2021
 ## Dagens fokuspunkt 
 Vi har idag fået review på vores inceptionsdokument, og har fokuseret på at få rettet til, forhold til feedback.
