@@ -1,3 +1,14 @@
+# Dato 26-03-2021
+## Dagens fokuspunkt 
+Gruppen har idag arbejdet på sekvensdiagrammer, samt analyseklassediagram i elaborationsfasen.
+Gruppen mødtes med Lone og fik en gennemgang af Analyseklassediagrammet, samt kontrakten og sekvensdiagrammer (dog ifht. journal 08). 
+
+## Bemærkninger 
+Gruppen mødtes med Lone, men vi fik af vide at det måske var lidt upraktisk at være foran ifht. manglende undervisning, så der stoppes for dagen.
+
+## Til næste gang:
+Der skal evt. laves flere spørgsmål til Interview med TV2.
+
 # Dato 23-03-2021
 ## Dagens fokuspunkt 
 - Vi har fået kigget på SCRUM og snakket om roller, derudover er vi kommet godt igang med brugsmønsterrealisering hvor vi har udarbejdet et detaljeret brugsmønster for alle use cases og desuden er vi gået igang med klassediagrammet. 
