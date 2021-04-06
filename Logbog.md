@@ -3,7 +3,7 @@
 I dag har gruppen fokuseret på at få nogenlunde færdiggjort brugsmønsterrealisering for alle use cases, her er der dog dukket nogle spørgsmål op undervejs, som vi skal have svar på for at vi kan færdiggøre brugsmønsterrealisering. Derudover har vi kigget på spørgsmål vi gerne vil still TV2 angående use cases og supplerende krav, som vi har fået sat ind i det to dokumenter vores vejleder har sat til rådighed.
 
 ## Til næste gang:
-- Eventuelt kigger på SCRUM igen, færdiggøre brugsmønsterrealiseringer og få oprettet projektet i Java samt Git (så vi ikke skal bruge for meget tid på det når vi skal til at kode)
+Eventuelt kigger på SCRUM igen, færdiggøre brugsmønsterrealiseringer og få oprettet projektet i Java samt Git (så vi ikke skal bruge for meget tid på det når vi skal til at kode)
 
 
 # Dato 26-03-2021
