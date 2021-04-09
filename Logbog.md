@@ -1,3 +1,10 @@
+# Dato 09-04-2021
+## Dagens fokuspunkt 
+- I dag har vi arbejdet videre på brugsmønsterrealisering og analyse diagram som vi er kommet godt videre med. Her mangler vi lige at få styr på de sidste ting, som vi skal snakke med vejleder om. Desuden har vi fået oprettet projektet på gitKraken og intelliJ.
+
+## Til næste gang:
+- Blive færdig med brugsmønsterrealiseringer og analyse diagram og få svar på alle vores spørgsmål.
+
 # Dato 06-04-2021
 ## Dagens fokuspunkt 
 I dag har gruppen fokuseret på at få nogenlunde færdiggjort brugsmønsterrealisering for alle use cases, her er der dog dukket nogle spørgsmål op undervejs, som vi skal have svar på for at vi kan færdiggøre brugsmønsterrealiseringen. Derudover har vi kigget på spørgsmål vi gerne vil stille TV2 angående use cases og supplerende krav. Disse spørgsmål har vi fået sat ind i det to dokumenter vores vejleder har stillet til rådighed for os. 
