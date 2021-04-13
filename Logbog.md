@@ -1,3 +1,18 @@
+# Dato 13-04-2021
+## Dagens fokuspunkt 
+- Hvad har gruppen fokuseret på i dag? 
+Idag har vi fukuseret på at få lavet videre på vores klassediagram, og arbejdet videre på arkitekturen af systemet.
+
+## Bemærkninger 
+- Forklaringer på hvorfor ting er gjort som de er, og hvorfor vi har valgt at arbejde med dem på en bestemt måde 
+- Ændringer skrives også her, og forklaring på hvorfor gruppen har valgt at lave ændringen 
+
+Vi begyndte stille og roligt at lave nogle små implementeringer samtidig, men der er stadig arbejde at lave på dette.
+
+## Til næste gang:
+Arbejde videre med design, og kode.
+
+
 # Dato 09-04-2021
 ## Dagens fokuspunkt 
 - I dag har vi arbejdet videre på brugsmønsterrealisering og analyse diagram som vi er kommet godt videre med. Her mangler vi lige at få styr på de sidste ting, som vi skal snakke med vejleder om. Desuden har vi fået oprettet projektet på gitKraken og intelliJ.
