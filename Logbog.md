@@ -1,3 +1,14 @@
+# Dato 20-04-21
+## Dagens fokuspunkt 
+- Idag har vi kigget på Arkitektur igen, med fokus på Præsentationslaget 
+
+## Bemærkninger 
+- vi har snakket om MVC build til præsentationen, men mangler noget feedback fra Lone/Henrik.
+
+## Til næste gang:
+- ingen lektier, men møde med lone(forhåbentligt) med gennemgang af vores Klasse diagram, og snak om præsentationslaget og hvordan vi skal gribe det an. 👍 
+
+
 # Dato 13-04-2021
 ## Dagens fokuspunkt 
 - Hvad har gruppen fokuseret på i dag? 
