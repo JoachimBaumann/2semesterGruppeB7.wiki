@@ -1,3 +1,12 @@
+# Dato 23-04-2021
+## Dagens fokuspunkt 
+- Vi har i dag haft et møde med Lone for at blive klogere på præsentationslaget, som vi er i tvivl om. Derudover har vi skrevet til vores vejleder omkring det også. 
+Vi har fået lavet en præsentation til fremlæggelsen til næste gang og har snakket om hvad vi skal have lavet om i vores brugsmønstre.
+
+## Til næste gang:
+- Ingen lektier, næste gang skal vi kigge vores brugsmønstre igennem, få sat maven op ved alle i gruppen og få færdiggjort vores overordnet klassediagram.
+
+
 # Dato 20-04-21
 ## Dagens fokuspunkt 
 - Idag har vi kigget på Arkitektur igen, med fokus på Præsentationslaget 
