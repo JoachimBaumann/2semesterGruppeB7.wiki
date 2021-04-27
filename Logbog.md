@@ -1,3 +1,11 @@
+# Dato 27-04-2021
+## Dagens fokuspunkt 
+- I dag har vi fremlagt og har fået feedback på vores inceptionsdokument, som vi har fået karakter for. Derudover har vi kigget på præsentationslaget og er blevet enige om hvordan det skal se ud, rent  GUI mæssigt. 
+
+## Til næste gang:
+- Vi skal mødes på fredag (online) hvor vi skal snakke om koden, arbejde videre på den og eventuelt uddele kode opgaver til hinanden.
+
+
 # Dato 23-04-2021
 ## Dagens fokuspunkt 
 - Vi har i dag haft et møde med Lone for at blive klogere på præsentationslaget, som vi er i tvivl om. Derudover har vi skrevet til vores vejleder omkring det også. 
