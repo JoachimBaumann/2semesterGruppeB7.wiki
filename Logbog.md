@@ -1,3 +1,16 @@
+# Dato 04-05-2021
+## Dagens fokuspunkt 
+- Idag har vi været splittet lidt op, halvdelen skrev rapport og den anden halvdel lavede database, og mergede ind i Main branch på Github..
+
+
+## Bemærkninger 
+- Forklaringer på hvorfor ting er gjort som de er, og hvorfor vi har valgt at arbejde med dem på en bestemt måde 
+- Ændringer skrives også her, og forklaring på hvorfor gruppen har valgt at lave ændringen 
+
+## Til næste gang:
+- Merge, connecte system og database, samt rapport skrivning, og kode.
+
+
 # Dato 30-04-2021
 ## Dagens fokuspunkt 
 - I dag har vi kigget på koden og er blevet enige om at vi vil kode lidt hver for sig, hvor vi har aftalt at vi kontakter hinanden hvis vi laver noget på koden og hvis vi har brug for hjælp med noget.
