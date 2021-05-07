@@ -1,3 +1,10 @@
+# Dato 07-05-2021
+## Dagens fokuspunkt 
+- I dag har projektgruppen været delt en smule op, men har stadig siddet samlet og snakket sammen. Databasen er blevet normaliseret og der er blevet oprettet forbindelse mellem koden og databasen, som voldte lidt problemer i starten. Derudover er der blevet arbejdet videre på rapporten.
+
+## Til næste gang:
+- Logik skal implementeres i koden.
+
 # Dato 04-05-2021
 ## Dagens fokuspunkt 
 - Idag har vi været splittet lidt op, halvdelen skrev rapport og den anden halvdel lavede database, og mergede ind i Main branch på Github..
