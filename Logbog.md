@@ -1,3 +1,19 @@
+# Dato 12-05-2021
+## Dagens fokuspunkt 
+- I dag har gruppen snakket videre om koden og set på hvor mange metoder der blevet udfyldt og hvilke der mangler. Desuden er der blevet snakket om rapporten, hvor der er blevet delt nogle afsnit ud blandt gruppemedlemmerne. Det er blevet aftalt at der skal arbejdes videre på koden og rapporten individuelt og at gruppen skal mødes igen online og snakke sammen om hvad der er blevet lavet osv.
+
+## Til næste gang:
+- Alle metoder skal udfyldes.
+
+
+# Dato 11-05-2021
+## Dagens fokuspunkt 
+- I dag er der blevet arbejdet videre med koden, hvor persistencelaget og domænelaget er blevet "koblet sammen". Desuden er der blevet skrevet videre på rapporten.
+
+## Til næste gang:
+- Metoder i koden skal udfyldes.
+
+
 # Dato 07-05-2021
 ## Dagens fokuspunkt 
 - I dag har projektgruppen været delt en smule op, men har stadig siddet samlet og snakket sammen. Databasen er blevet normaliseret og der er blevet oprettet forbindelse mellem koden og databasen, som voldte lidt problemer i starten. Derudover er der blevet arbejdet videre på rapporten.
