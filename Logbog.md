@@ -1,3 +1,11 @@
+# Dato 18-05-2021
+## Dagens fokuspunkt 
+- I dag har gruppen delt sig op så nogle har arbejdet på rapport og andre har arbejdet på kode. Rapporten mangler afsnit 4, konklusion, diskussion og perspektivering, som der så småt bliver arbejdet på. Med hensyn til kodedelen arbejdes der på at lave en facade, som skal forbinde præsentationslaget med domænelaget og dermed også persistenslaget. 
+
+## Til næste gang:
+- Der skal arbejdes videre på koden og rapporten, gruppen mødes igen fysisk den 19/05.
+
+
 # Dato 12-05-2021
 ## Dagens fokuspunkt 
 - I dag har gruppen snakket videre om koden og set på hvor mange metoder der blevet udfyldt og hvilke der mangler. Desuden er der blevet snakket om rapporten, hvor der er blevet delt nogle afsnit ud blandt gruppemedlemmerne. Det er blevet aftalt at der skal arbejdes videre på koden og rapporten individuelt og at gruppen skal mødes igen online og snakke sammen om hvad der er blevet lavet osv.
