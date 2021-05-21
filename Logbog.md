@@ -1,3 +1,13 @@
+# Dato 19-05-2021
+## Dagens fokuspunkt 
+- Gruppen har i dag oprettet flere tabeller i databasen (Producer og systemadmin) og har desuden arbejdet videre på facaden og de metoder der ligger i den. Der er desuden blevet skrevet videre på rapporten, men afsnit 4 mangler fortsat. 
+
+## Bemærkninger 
+- Gruppen mødtes fysisk.
+
+## Til næste gang:
+- Der skal arbejdes videre på koden, hvor GUI skal kædes sammen med domænelaget og databasen.
+
 # Dato 18-05-2021
 ## Dagens fokuspunkt 
 - I dag har gruppen delt sig op så nogle har arbejdet på rapport og andre har arbejdet på kode. Rapporten mangler afsnit 4, konklusion, diskussion og perspektivering, som der så småt bliver arbejdet på. Med hensyn til kodedelen arbejdes der på at lave en facade, som skal forbinde præsentationslaget med domænelaget og dermed også persistenslaget. 
